@@ -60,9 +60,9 @@ export const about = {
   portrait: '/images/formalpicbellen2real.png',
   bio: [
     {
-      en: "I'm a Full Stack / Web Developer with 2+ years building products end to end. On the frontend I lean on React and Vite; when a backend is needed I reach for Laravel, Inertia.js, and MySQL—keeping the stack focused so the work stays fast and clear.",
-      tl: "Isa akong Full Stack / Web Developer na may 2+ taong karanasan sa pagbuo ng produkto mula simula hanggang tapos. Sa frontend, React at Vite ang gamit ko; kapag kailangan ng backend, Laravel, Inertia.js, at MySQL—maikli ang stack para mabilis at malinaw ang daloy.",
-    },
+      en: 'IT Student and aspiring Full Stack/Web Developer with hands-on experience building modern web applications using React, Laravel, and MySQL. Passionate about developing responsive, user-friendly interfaces, designing efficient backend systems, and implementing security-focused solutions. Experienced in leveraging AI-powered tools such as Cursor, Claude, and Gemini throughout the development process, from system planning and architecture to coding, debugging, and optimization. Focused on using technology and AI effectively to improve development efficiency while maintaining code quality and delivering practical solutions.',
+      tl: 'IT Student at aspiring Full Stack/Web Developer na may hands-on na karanasan sa pagbuo ng modernong web application gamit ang React, Laravel, at MySQL. Interesado sa paggawa ng responsive at user-friendly na interface, pagdisenyo ng efficient na backend system, at pag-implement ng security-focused na solusyon. Sanay sa paggamit ng AI-powered tools tulad ng Cursor, Claude, at Gemini sa buong proseso ng development, mula sa system planning at architecture hanggang coding, debugging, at optimization. Nakatuon sa epektibong paggamit ng teknolohiya at AI para mapabilis ang development habang pinapanatili ang kalidad ng code at naghahatid ng praktikal na solusyon.',
+  },
     {
       en: "I'm a problem-solver first, and I still care how the result looks and feels. AI is part of my daily workflow—not as a shortcut, but to clear space for the decisions that deserve attention. Open to opportunities where that mix of craft and curiosity matters.",
       tl: "Problem-solver muna ako, pero importante pa rin sa akin ang hitsura at pakiramdam ng resulta. Bahagi ng araw-araw kong trabaho ang AI—hindi shortcut, kundi para magkaroon ng espasyo sa mga desisyong kailangan ng atensyon. Bukas ako sa mga pagkakataon kung saan may say ang craft at curiosity.",
